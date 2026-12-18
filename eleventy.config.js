@@ -1,4 +1,7 @@
+import { HtmlBasePlugin } from "@11ty/eleventy";
+
 export default async function(eleventyConfig) {
+    eleventyConfig.addPlugin(HtmlBasePlugin);
     eleventyConfig.setInputDirectory("src")
     eleventyConfig.addPassthroughCopy("src/**/*.css")
     eleventyConfig.addPassthroughCopy("src/**/*.png")
@@ -14,8 +17,6 @@ export default async function(eleventyConfig) {
     eleventyConfig.setLayoutsDirectory("_layouts")
 
 
-    eleventyConfig.addPassthroughCopy("css");
-    eleventyConfig.addPassthroughCopy("images");
     return {
       pathPrefix: "/RB3DX-Site/",
     };

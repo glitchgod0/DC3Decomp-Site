@@ -14,6 +14,6 @@ export default async function(eleventyConfig) {
     eleventyConfig.setLayoutsDirectory("_layouts")
 
   return {
-    pathPrefix: "/decomp/",
+    pathPrefix: "/RB3DX-Site/",
   };
 };

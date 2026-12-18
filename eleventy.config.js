@@ -18,6 +18,6 @@ export default async function(eleventyConfig) {
 
 
     return {
-      pathPrefix: "/RB3DX-Site/",
+      pathPrefix: "/DC3Decomp-Site/",
     };
 };

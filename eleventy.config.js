@@ -13,7 +13,10 @@ export default async function(eleventyConfig) {
     eleventyConfig.addPassthroughCopy("src/**/*.woff2")
     eleventyConfig.setLayoutsDirectory("_layouts")
 
-  return {
-    pathPrefix: "/RB3DX-Site/",
-  };
+
+    eleventyConfig.addPassthroughCopy("css");
+    eleventyConfig.addPassthroughCopy("images");
+    return {
+      pathPrefix: "/RB3DX-Site/",
+    };
 };
